@@ -1,0 +1,24 @@
+{
+  "name": "mi-proyecto-ci-cd",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000p\u0000r\u0000u\u0000e\u0000b\u0000a\u0000s\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xhope17/mi-proyecto-ci-cd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Xhope17/mi-proyecto-ci-cd/issues"
+  },
+  "homepage": "https://github.com/Xhope17/mi-proyecto-ci-cd#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
